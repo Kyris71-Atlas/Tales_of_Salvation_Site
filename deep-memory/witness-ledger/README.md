@@ -19,10 +19,16 @@ While Sol is an active character, this folder keeps growing. Each new leaf can b
 
 | # | File | Virtual page |
 |---|---|---|
-| 01 | `01-story-of-the-witness-so-far.md` | `witness-open.html` · leaf I |
+| 01 | `01-story-of-the-witness-so-far.md` | `witness-open.html` · leaf I *Story of the Witness* |
 | 02 | `Leaf_02 Session_06.md` | `witness-open.html` · leaf II *The Memory That Traveled* |
 | 03 | `Leaf_03_Session_07.md` | `witness-open.html` · leaf III *Stay Close* |
 | 04 | `Leaf_04_Session_08.md` | `witness-open.html` · leaf IV *Where the Light Fell* |
+| 05 | `Leaf_05_Session_09.md` | `witness-open.html` · leaf V *Eyes Opening in the Dark* |
+| 06 | `Leaf_06_Session_10.md` | `witness-open.html` · leaf VI *Where the Lines Were Drawn* |
+| 07 | `Leaf_07_Session_11.md` | `witness-open.html` · leaf VII *For a Moment, Someone Tried* |
+| 08 | `Leaf_08_Session_12.md` | `witness-open.html` · leaf VIII *The Memory That Passed Through Walls* |
+| 09 | `Leaf_09_Session_13.md` | `witness-open.html` · leaf IX *The Memory That Held the Line* |
+| 10 | `Leaf_10_Session_14.md` | `witness-open.html` · leaf X *The Memory Behind the Secret Door* |
 
 ## SCR (do not publish)
 
